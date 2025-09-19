@@ -1,1 +1,1 @@
-Welcome to the BlueyASI.github.io wiki!
+Welcome to the Blueyasi Project Wiki！
